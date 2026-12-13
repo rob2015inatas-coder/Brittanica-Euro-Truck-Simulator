@@ -1,0 +1,6 @@
+{
+  "name": "Britannia & Euro Haulage Simulator (£)",
+  "description": "Drive articulated lorries across the entire UK and Europe in a realistic 3D Euro Truck Simulator experience powered by Pound Sterling (£).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
